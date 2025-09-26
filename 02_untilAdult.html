@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Until Adult</title>
+</head>
+<body>
+    <div id="container"></div>
+    <script>
+        const container = document.getElementById("container");
+        let age;
+        do {
+            const input = prompt("Please enter your age:");
+            age = Number(input);
+        } while (isNaN(age) || age < 18);
+        container.innerHTML = "<h1>Welcome to my awesome website for adult people</h1>";
+    </script>
+</body>
+</html>
